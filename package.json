@@ -1,0 +1,18 @@
+{
+  "name": "claude-telegram-bot",
+  "version": "1.0.0",
+  "description": "Puente entre Telegram y tu Claude Code (usa tu suscripcion, no API key)",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.141",
+    "dotenv": "^16.4.5",
+    "grammy": "^1.30.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
