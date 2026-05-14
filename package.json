@@ -8,7 +8,6 @@
     "start": "node bot.js"
   },
   "dependencies": {
-    "@anthropic-ai/claude-agent-sdk": "^0.2.141",
     "dotenv": "^16.4.5",
     "grammy": "^1.30.0"
   },
